@@ -6,7 +6,7 @@ I like owning a feature end to end — from the database schema to what the user
 
 ## What I'm building
 
-**[Rumbo](https://github.com/mrouaux10)** *(private)* — Multi-tenant B2B SaaS for the insurance brokerage market. I own the architecture and lead development. Tenant isolation enforced at the database level through **PostgreSQL Row-Level Security**, across 8 functional modules: multi-tenant auth, contact CRM, policy and renewal tracking, claims, dashboard, WhatsApp integration and compliant data export.
+**Rumbo** *(private)* — Multi-tenant B2B SaaS. I own the architecture and lead development. Tenant isolation enforced at the database level through **PostgreSQL Row-Level Security**, with authentication, CRM, scheduling, notifications and compliant data export across the platform.
 `React 19` `Vite` `TypeScript` `Node.js` `Express` `Drizzle ORM` `PostgreSQL (Neon)` `Zod` `Docker` `Vercel` `GitHub Actions`
 
 **Finolio** *(private)* — Investment portfolio analytics SaaS unifying stocks, CEDEARs, bonds, crypto and funds. Built an **asynchronous worker system with Laravel Horizon and Redis** that ingests prices from multiple external sources, computes daily metrics and fires alerts automatically. Freemium subscriptions through Mercado Pago with granular plan-based authorization.
