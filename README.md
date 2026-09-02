@@ -1,49 +1,54 @@
 # Hi, I'm Matias Rouaux
 
-Full Stack Developer with 6+ years of experience building web applications, currently focused on React and TypeScript.
+Full Stack Developer with 6+ years building production web applications, focused on **React and TypeScript**. Currently Frontend Developer at **Global Payments**, a US payments fintech.
 
-My background covers the full JavaScript ecosystem — from frontend development with Vue and React to backend services with Node.js and Express, working with both relational and non-relational databases, and deploying with Docker across different environments.
+I like owning a feature end to end — from the database schema to what the user actually clicks — and I care about why an architectural decision was made enough to write it down.
 
-I started my professional career at the National University of Córdoba, where I worked on a full stack platform using Vue.js, Node.js, Express and MongoDB. I then joined a Buenos Aires-based software company where I worked as a Frontend Developer on a commercial e-commerce product built with Vue.js, Vuex and Bootstrap Vue, serving clients across multiple countries and languages. The company and its product were later acquired by a US-based fintech corporation, where I've continued working as a Frontend Developer up to today — collaborating with cross-functional teams, implementing SCRUM workflows, and maintaining code quality standards through specialized tooling.
+## What I'm building
 
-On the side, I've been deepening my React knowledge through a comprehensive set of hands-on projects covering hooks, TypeScript, state management with Context API, Zustand and React Query, form handling with React Hook Form, API integration with Zod validation, and full-stack development with both PERN and MERN stacks.
+**[Rumbo](https://github.com/mrouaux10)** *(private)* — Multi-tenant B2B SaaS for the insurance brokerage market. I own the architecture and lead development. Tenant isolation enforced at the database level through **PostgreSQL Row-Level Security**, across 8 functional modules: multi-tenant auth, contact CRM, policy and renewal tracking, claims, dashboard, WhatsApp integration and compliant data export.
+`React 19` `Vite` `TypeScript` `Node.js` `Express` `Drizzle ORM` `PostgreSQL (Neon)` `Zod` `Docker` `Vercel` `GitHub Actions`
+
+**Finolio** *(private)* — Investment portfolio analytics SaaS unifying stocks, CEDEARs, bonds, crypto and funds. Built an **asynchronous worker system with Laravel Horizon and Redis** that ingests prices from multiple external sources, computes daily metrics and fires alerts automatically. Freemium subscriptions through Mercado Pago with granular plan-based authorization.
+`PHP 8.2` `Laravel 12` `PostgreSQL` `Redis` `Alpine.js` `Tailwind CSS` `Docker`
+
+## Career
+
+I started at the **National University of Córdoba**, building a platform with Vue.js, Node.js, Express and MongoDB, and introducing CI to the team. I then joined a Buenos Aires software company as a Frontend Developer on a commercial e-commerce product with an international client base. **That company and its product were acquired by Global Payments** — I stayed on and have kept building it since, now working with distributed teams across time zones.
 
 ## Tech I work with
 
-**Frontend:** React, Vue.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS/SCSS
+**Frontend** · React 19 · TypeScript · Vue.js 3 · Angular 20 · Vite · Tailwind CSS · PWA · HTML/CSS/SCSS
 
-**State management:** Zustand, Context API, useReducer, Vuex
+**State & data** · Zustand · TanStack Query · Context API + useReducer · React Hook Form · Zod · Vuex
 
-**Backend:** Node.js, Express, Laravel, PHP
+**Backend** · Node.js · Express · REST APIs · Drizzle ORM · Mongoose · Laravel · Redis
 
-**Databases:** MongoDB, PostgreSQL, MySQL, SQL Server
+**Databases** · PostgreSQL · MongoDB · MySQL · SQL Server
 
-**Tools & infra:** Docker, Git, AWS (S3, Lambda, CloudFront, EC2), Nginx, Vite
+**Testing** · Vitest · Jest · React Testing Library · Cypress · Supertest
 
-**Testing:** Jest, Cypress
+**Infra** · Docker · Docker Compose · GitHub Actions · Vercel · Nginx · AWS (Lambda, S3, CloudFront, EC2, Route53)
 
-## Recent projects
+## Open-source projects
 
-A selection of React + TypeScript applications I've built recently:
+React 19 + TypeScript applications, each one built around a specific pattern:
 
-- [Expense Tracker](https://github.com/mrouaux10/expense-tracker) — budget planner with Context API, useReducer, swipe gestures and an interactive pie chart
-- [Vet Patient Manager](https://github.com/mrouaux10/vet-patient-manager) — patient management system with Zustand, React Hook Form and toast notifications
-- [Weather App](https://github.com/mrouaux10/weather-app) — weather search with live API integration, Zod validation and CSS Modules
-- [Crypto Price Tracker](https://github.com/mrouaux10/crypto-price-tracker) — cryptocurrency price checker with Zustand slices and Zod schema validation
-- [Guitar Shop](https://github.com/mrouaux10/guitar-shop) — e-commerce cart with custom hooks and useReducer
-- [Calorie Tracker](https://github.com/mrouaux10/calorie-tracker) — activity tracker with useReducer and Context API
-- [Tip Calculator](https://github.com/mrouaux10/tip-calculator) — restaurant order and tip calculator with performance optimization via useMemo and useCallback
+| Project | What it demonstrates |
+|---|---|
+| [expense-tracker](https://github.com/mrouaux10/expense-tracker) | Context API + useReducer, swipe gestures, interactive charts |
+| [vet-patient-manager](https://github.com/mrouaux10/vet-patient-manager) | Zustand, React Hook Form, toast notifications |
+| [weather-app](https://github.com/mrouaux10/weather-app) | API integration, Zod validation, CSS Modules |
+| [crypto-price-tracker](https://github.com/mrouaux10/crypto-price-tracker) | Zustand slices, Zod schema validation |
+| [calorie-tracker](https://github.com/mrouaux10/calorie-tracker) | useReducer with Context API |
+| [tip-calculator](https://github.com/mrouaux10/tip-calculator) | Performance optimization with useMemo/useCallback |
+| [guitar-shop](https://github.com/mrouaux10/guitar-shop) | Custom hooks, useReducer, cart state |
+| [gifs-app-angular](https://github.com/mrouaux10/gifs-app-angular) | Angular 20 standalone components, RxJS |
 
-## Other projects
+## Background
 
-**Finolio** (2024 – present) — A SaaS platform I'm building with a partner to fill a gap in the Argentine market: serious portfolio analysis tools for retail investors. It centralizes stocks, CEDEARs, bonds, crypto and funds in one place and analyzes them in real time with technical indicators, risk metrics and portfolio projections. Under the hood, an async worker system built with Laravel Horizon and Redis pulls prices from multiple external sources, calculates daily metrics and triggers alerts automatically. The frontend is fully reactive without heavy frameworks — Alpine.js and Blade with native dark mode. Business model is freemium with subscriptions processed through Mercado Pago, which required designing a granular authorization system tied to plan-based feature access. Stack: PHP 8.2, Laravel 12, PostgreSQL, Redis, Alpine.js, Tailwind CSS, Docker, Vite.
+**Systems Information Engineer** — UTN, National Technological University (Córdoba, Argentina)
 
-**MILO** (2020) — Thesis project for my Systems Engineering degree. A fullstack platform for independent artists to distribute audiovisual content to end users, including a payment system, streaming capabilities and user access control. Built with Angular 9, Laravel, MongoDB and Mongoose, AWS services (S3, CloudFront, EC2, MediaConvert, Lambda), Docker and docker-compose.
-
-## Education
-
-Systems Engineering — Universidad Tecnológica Nacional (UTN FRC), Córdoba, Argentina · Graduated 2024
-
-## Get in touch
+Based in Córdoba, Argentina (**GMT-3**) — fully set up for remote work with US and European teams.
 
 [LinkedIn](https://www.linkedin.com/in/mrouaux/) · mrouaux10@gmail.com
