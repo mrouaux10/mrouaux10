@@ -1,54 +1,39 @@
-# Hi, I'm Matias Rouaux
+# Hi, I'm Matías Rouaux
 
-Full Stack Developer with 6+ years building production web applications, focused on **React and TypeScript**. Currently Frontend Developer at **Global Payments**, a US payments fintech.
-
-I like owning a feature end to end — from the database schema to what the user actually clicks — and I care about why an architectural decision was made enough to write it down.
+Frontend developer with 7+ years shipping web apps to production, 5+ of them at **Global Payments**, a US payments fintech. Since 2024 I've been building booking and online-ordering apps for merchants in the US and Canada with **Angular**, NgRx Signals and Nx. Before that I worked with **Vue and Nuxt** on the Wobiz e-commerce platform. On my own I build with **React and Node.js**.
 
 ## What I'm building
 
-**Rumbo** *(private)* — Multi-tenant B2B SaaS. I own the architecture and lead development. Tenant isolation enforced at the database level through **PostgreSQL Row-Level Security**, with authentication, CRM, scheduling, notifications and compliant data export across the platform.
-`React 19` `Vite` `TypeScript` `Node.js` `Express` `Drizzle ORM` `PostgreSQL (Neon)` `Zod` `Docker` `Vercel` `GitHub Actions`
+**Rumbo** (private). A management system for insurance brokers in Argentina, in production since August 2026. React 18 SPA with Vite and TanStack Query, an Express 5 + TypeScript API, and multi-tenant isolation with PostgreSQL Row-Level Security. Runs on a VPS with Docker Compose and Caddy. [turumbo.com.ar](https://www.turumbo.com.ar)
 
-**Finolio** *(private)* — Investment portfolio analytics SaaS unifying stocks, CEDEARs, bonds, crypto and funds. Built an **asynchronous worker system with Laravel Horizon and Redis** that ingests prices from multiple external sources, computes daily metrics and fires alerts automatically. Freemium subscriptions through Mercado Pago with granular plan-based authorization.
-`PHP 8.2` `Laravel 12` `PostgreSQL` `Redis` `Alpine.js` `Tailwind CSS` `Docker`
+**Teslo Shop**. An online store from a NestJS course: a NestJS API with PostgreSQL and TypeORM (JWT auth, roles, WebSockets, image uploads), plus my own React 19 + TypeScript frontend. [Live demo](https://teslo-store.netlify.app) · [frontend](https://github.com/mrouaux10/teslo-shop-frontend) · [backend](https://github.com/mrouaux10/teslo-shop-backend)
 
-## Career
+**Finolio** (private). Portfolio analytics for Argentine investors, co-founded in 2026. Laravel 12, PostgreSQL, and background jobs with Laravel Horizon and Redis. [finolio.io](https://finolio.io)
 
-I started at the **National University of Córdoba**, building a platform with Vue.js, Node.js, Express and MongoDB, and introducing CI to the team. I then joined a Buenos Aires software company as a Frontend Developer on a commercial e-commerce product with an international client base. **That company and its product were acquired by Global Payments** — I stayed on and have kept building it since, now working with distributed teams across time zones.
+## Tech
 
-## Tech I work with
+**Frontend** · Angular 20 · React · Vue 3 · Nuxt · TypeScript · NgRx Signals · TanStack Query · Zustand · Tailwind CSS
 
-**Frontend** · React 19 · TypeScript · Vue.js 3 · Angular 20 · Vite · Tailwind CSS · PWA · HTML/CSS/SCSS
+**Backend** · Node.js · Express · NestJS · Fastify · PHP / Laravel
 
-**State & data** · Zustand · TanStack Query · Context API + useReducer · React Hook Form · Zod · Vuex
+**Data** · PostgreSQL · MySQL · MongoDB · Redis
 
-**Backend** · Node.js · Express · REST APIs · Drizzle ORM · Mongoose · Laravel · Redis
+**Testing** · Jest · Playwright · Vitest · React Testing Library
 
-**Databases** · PostgreSQL · MongoDB · MySQL · SQL Server
+**Infra** · Docker · AWS · Jenkins · GitHub Actions · Nx · pnpm
 
-**Testing** · Vitest · Jest · React Testing Library · Cypress · Supertest
+## Course projects
 
-**Infra** · Docker · Docker Compose · GitHub Actions · Vercel · Nginx · AWS (Lambda, S3, CloudFront, EC2, Route53)
-
-## Open-source projects
-
-React 19 + TypeScript applications, each one built around a specific pattern:
-
-| Project | What it demonstrates |
+| Project | What it shows |
 |---|---|
-| [expense-tracker](https://github.com/mrouaux10/expense-tracker) | Context API + useReducer, swipe gestures, interactive charts |
-| [vet-patient-manager](https://github.com/mrouaux10/vet-patient-manager) | Zustand, React Hook Form, toast notifications |
-| [weather-app](https://github.com/mrouaux10/weather-app) | API integration, Zod validation, CSS Modules |
-| [crypto-price-tracker](https://github.com/mrouaux10/crypto-price-tracker) | Zustand slices, Zod schema validation |
+| [nest-pokemons-app](https://github.com/mrouaux10/nest-pokemons-app) | NestJS with MongoDB (Mongoose) and Docker |
+| [vet-patient-manager](https://github.com/mrouaux10/vet-patient-manager) | Zustand and React Hook Form |
+| [crypto-price-tracker](https://github.com/mrouaux10/crypto-price-tracker) | Zustand slices and Zod |
+| [expense-tracker](https://github.com/mrouaux10/expense-tracker) | Context API and useReducer |
+| [weather-app](https://github.com/mrouaux10/weather-app) | API calls and Zod validation |
 | [calorie-tracker](https://github.com/mrouaux10/calorie-tracker) | useReducer with Context API |
-| [tip-calculator](https://github.com/mrouaux10/tip-calculator) | Performance optimization with useMemo/useCallback |
-| [guitar-shop](https://github.com/mrouaux10/guitar-shop) | Custom hooks, useReducer, cart state |
-| [gifs-app-angular](https://github.com/mrouaux10/gifs-app-angular) | Angular 20 standalone components, RxJS |
+| [tip-calculator](https://github.com/mrouaux10/tip-calculator) | useMemo and useCallback |
+| [guitar-shop](https://github.com/mrouaux10/guitar-shop) | Custom hooks and useReducer |
+| [gifs-app-angular](https://github.com/mrouaux10/gifs-app-angular) | Angular 20 standalone components and RxJS |
 
-## Background
-
-**Systems Information Engineer** — UTN, National Technological University (Córdoba, Argentina)
-
-Based in Córdoba, Argentina (**GMT-3**) — fully set up for remote work with US and European teams.
-
-[LinkedIn](https://www.linkedin.com/in/mrouaux/) · mrouaux10@gmail.com
+Information Systems Engineer (UTN) · Córdoba, Argentina (GMT-3) · [LinkedIn](https://www.linkedin.com/in/mrouaux/) · mrouaux10@gmail.com
